@@ -1,0 +1,119 @@
+{
+  "id": "48caaeeb-6945-4aaf-a2a9-1312cb359369",
+  "kind": "tune",
+  "version": 13,
+  "revises": "49589ef1-fcca-4efa-b72d-472d4a6ce954",
+  "series_no": null,
+  "title": null,
+  "line": null,
+  "park_day": 17,
+  "made_at": "2026-12-23T19:00:00.590Z",
+  "body": {
+    "key": "C minor",
+    "tempo": 92,
+    "tracks": [
+      [
+        {
+          "t": 0,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 1,
+          "dur": 0.5,
+          "vel": 100,
+          "pitch": 36
+        },
+        {
+          "t": 2,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 3,
+          "dur": 0.5,
+          "vel": 100,
+          "pitch": 36
+        }
+      ],
+      [
+        {
+          "t": 0,
+          "dur": 0.5,
+          "vel": 105,
+          "pitch": 38
+        },
+        {
+          "t": 1,
+          "dur": 0.5,
+          "vel": 105,
+          "pitch": 38
+        },
+        {
+          "t": 2,
+          "dur": 0.5,
+          "vel": 105,
+          "pitch": 38
+        },
+        {
+          "t": 3,
+          "dur": 0.5,
+          "vel": 105,
+          "pitch": 38
+        }
+      ],
+      [
+        {
+          "t": 0,
+          "dur": 0.25,
+          "vel": 80,
+          "pitch": 42
+        },
+        {
+          "t": 0.5,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 1,
+          "dur": 0.25,
+          "vel": 80,
+          "pitch": 42
+        },
+        {
+          "t": 1.5,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 2,
+          "dur": 0.25,
+          "vel": 80,
+          "pitch": 42
+        },
+        {
+          "t": 2.5,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 3,
+          "dur": 0.25,
+          "vel": 80,
+          "pitch": 42
+        },
+        {
+          "t": 3.5,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        }
+      ]
+    ]
+  }
+}
