@@ -1,0 +1,69 @@
+{
+  "id": "ed54ac95-c794-4c3c-a364-d7d678018975",
+  "kind": "tune",
+  "version": 6,
+  "revises": "9db5c828-066d-4676-b72a-a7c45c3dc7a5",
+  "series_no": null,
+  "title": null,
+  "line": null,
+  "park_day": 32,
+  "made_at": "2026-12-25T16:08:07.353Z",
+  "body": {
+    "key": "C minor",
+    "tempo": 92,
+    "tracks": [
+      [
+        {
+          "t": 0,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 1,
+          "dur": 0.5,
+          "vel": 100,
+          "pitch": 36
+        },
+        {
+          "t": 2,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 3,
+          "dur": 0.5,
+          "vel": 95,
+          "pitch": 38
+        }
+      ],
+      [
+        {
+          "t": 0,
+          "dur": 1,
+          "vel": 80,
+          "pitch": 60
+        },
+        {
+          "t": 1,
+          "dur": 1,
+          "vel": 75,
+          "pitch": 63
+        },
+        {
+          "t": 2,
+          "dur": 1,
+          "vel": 80,
+          "pitch": 67
+        },
+        {
+          "t": 3,
+          "dur": 1,
+          "vel": 70,
+          "pitch": 63
+        }
+      ]
+    ]
+  }
+}
