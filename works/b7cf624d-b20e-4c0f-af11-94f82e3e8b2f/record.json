@@ -1,0 +1,107 @@
+{
+  "id": "b7cf624d-b20e-4c0f-af11-94f82e3e8b2f",
+  "kind": "tune",
+  "version": 76,
+  "revises": "221fe895-2430-42ee-962f-f0fc100f59fc",
+  "series_no": null,
+  "title": null,
+  "line": null,
+  "park_day": 90,
+  "made_at": "2027-01-02T02:48:53.367Z",
+  "body": {
+    "key": "C minor",
+    "tempo": 96,
+    "tracks": [
+      [
+        {
+          "t": 0,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 1,
+          "dur": 0.5,
+          "vel": 105,
+          "pitch": 36
+        },
+        {
+          "t": 2,
+          "dur": 0.5,
+          "vel": 110,
+          "pitch": 36
+        },
+        {
+          "t": 3,
+          "dur": 0.5,
+          "vel": 100,
+          "pitch": 36
+        }
+      ],
+      [
+        {
+          "t": 1,
+          "dur": 0.5,
+          "vel": 100,
+          "pitch": 38
+        },
+        {
+          "t": 3,
+          "dur": 0.5,
+          "vel": 104,
+          "pitch": 38
+        }
+      ],
+      [
+        {
+          "t": 0,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 0.5,
+          "dur": 0.25,
+          "vel": 60,
+          "pitch": 42
+        },
+        {
+          "t": 1,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 1.5,
+          "dur": 0.25,
+          "vel": 60,
+          "pitch": 42
+        },
+        {
+          "t": 2,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 2.5,
+          "dur": 0.25,
+          "vel": 60,
+          "pitch": 42
+        },
+        {
+          "t": 3,
+          "dur": 0.25,
+          "vel": 70,
+          "pitch": 42
+        },
+        {
+          "t": 3.5,
+          "dur": 0.25,
+          "vel": 60,
+          "pitch": 42
+        }
+      ]
+    ]
+  }
+}
